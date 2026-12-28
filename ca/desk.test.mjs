@@ -1,4 +1,4 @@
-// node --test ca/
+// node --test ca/desk.test.mjs
 // Needs an openssl binary; OPENSSL=/usr/bin/openssl picks another one.
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
