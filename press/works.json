@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "certscan",
+    "repo": "MRX7999/rust-cert-scan",
+    "name": "certscan",
+    "ink": "green",
+    "lang": "Rust",
+    "line": {
+      "en": "The testssl.sh report in 0.11 s instead of 93, timed on loopback",
+      "ru": "Отчёт testssl.sh за 0,11 с вместо 93, замер на loopback"
+    }
+  },
+  {
+    "slug": "perplexicode",
+    "repo": "MRX7999/PerplexiCode-Kilo",
+    "name": "PerplexiCode Kilo",
+    "ink": "blue",
+    "lang": "TypeScript",
+    "line": {
+      "en": "Coding agent for VS Code and the terminal on a Perplexity plan, no API keys",
+      "ru": "Агент для VS Code и терминала на подписке Perplexity, без ключей API"
+    }
+  },
+  {
+    "slug": "parrotdeck",
+    "repo": "MRX7999/ParrotDeck",
+    "name": "ParrotDeck",
+    "ink": "violet",
+    "lang": "Swift, Go",
+    "line": {
+      "en": "Parrot OS in your own cloud account, opened from a Mac or iPad with a passkey",
+      "ru": "Parrot OS в вашем облаке, вход с Mac или iPad по ключу доступа"
+    }
+  },
+  {
+    "slug": "music",
+    "repo": "MRX7999/AI-Music-Studio",
+    "name": "AI Music Studio",
+    "ink": "crimson",
+    "lang": "Swift, Python",
+    "line": {
+      "en": "Writes a song, then lets you seat the band and choose the microphones",
+      "ru": "Пишет песню и даёт вам рассадить группу и выбрать микрофоны"
+    }
+  },
+  {
+    "slug": "winmac",
+    "repo": "MRX7999/GTA6-WinMac-Plus",
+    "name": "WinMac Plus",
+    "ink": "ochre",
+    "lang": "Swift",
+    "line": {
+      "en": "Story-mode trainer and save editor for GTA VI on Apple Silicon",
+      "ru": "Трейнер и редактор сохранений для сюжетного режима GTA VI на Apple Silicon"
+    }
+  }
+]

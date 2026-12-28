@@ -1,0 +1,8 @@
+# Printed by the press or the desk, not written by hand
+assets/**/*.svg linguist-generated
+issued/** linguist-generated
+press/type.json linguist-generated
+press/releases.json linguist-generated
+ca/register.json linguist-generated
+*.der binary
+*.webp binary

@@ -1,0 +1,33 @@
+# The registration desk: signs visitors who open an issue, see ca/README.md.
+name: Desk
+
+on:
+  issues:
+    types: [opened, edited]
+  schedule:
+    - cron: '17 5 * * 1' # Mondays: releases, postmarks, a fresh revocation list
+  workflow_dispatch:
+
+permissions: {}
+
+# One desk at a time. A round reads every open issue, so runs that get dropped
+# from the queue lose nothing.
+concurrency:
+  group: desk
+  cancel-in-progress: false
+
+jobs:
+  desk:
+    if: github.repository == 'MRX7999/MRX7999'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: node --test ca/desk.test.mjs
+      - run: node ca/desk.mjs
+        env:
+          CA_KEY: ${{ secrets.CA_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
