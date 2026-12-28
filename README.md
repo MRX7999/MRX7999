@@ -88,6 +88,9 @@ Setup usually takes 15 to 30 minutes and runs on the server, so the app can be c
 ## Get signed
 
 <!-- wall -->
+<p>
+<a href="https://github.com/MRX7999/MRX7999/issues/new?title=sign+me&body=Hidden+word+%28optional%29%3A+"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/next-0001-uv.svg"><img src="assets/en/next-0001-day.svg" width="132" alt="№ 0001: sign me"></picture></a>
+</p>
 <!-- /wall -->
 
 Open an issue titled [`sign me`](https://github.com/MRX7999/MRX7999/issues/new?title=sign+me&body=Hidden+word+%28optional%29%3A+). In about a minute you have a certificate from this root for your GitHub account, and your stamp hangs here. Write the hidden word in the issue and the stamp gets a star.

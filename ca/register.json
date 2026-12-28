@@ -1,6 +1,9 @@
 {
   "next": 1,
-  "crl": { "number": 0, "at": null },
+  "crl": {
+    "number": 1,
+    "at": "2026-12-28T10:55:05.000Z"
+  },
   "entries": [],
   "revoked": []
 }

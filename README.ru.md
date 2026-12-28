@@ -88,6 +88,9 @@ code --install-extension MRX7999.perplexicode-kilo
 ## Получить подпись
 
 <!-- wall -->
+<p>
+<a href="https://github.com/MRX7999/MRX7999/issues/new?title=%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%88%D0%B8%D1%82%D0%B5+%D0%BC%D0%B5%D0%BD%D1%8F&body=%D0%A1%D0%BF%D1%80%D1%8F%D1%82%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5+%D1%81%D0%BB%D0%BE%D0%B2%D0%BE+%28%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%29%3A+"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/next-0001-uv.svg"><img src="assets/ru/next-0001-day.svg" width="132" alt="№ 0001: подпишите меня"></picture></a>
+</p>
 <!-- /wall -->
 
 Создайте issue с заголовком [`подпишите меня`](https://github.com/MRX7999/MRX7999/issues/new?title=%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%88%D0%B8%D1%82%D0%B5+%D0%BC%D0%B5%D0%BD%D1%8F&body=%D0%A1%D0%BF%D1%80%D1%8F%D1%82%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5+%D1%81%D0%BB%D0%BE%D0%B2%D0%BE+%28%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%29%3A+). Примерно через минуту у вас будет сертификат от этого корня на ваш аккаунт GitHub, а здесь повиснет ваша марка. Впишите в issue спрятанное слово, и на марке появится звезда.
