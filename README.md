@@ -98,6 +98,7 @@ Open an issue titled [`sign me`](https://github.com/MRX7999/MRX7999/issues/new?t
 
 <details>
 <summary>What it publishes, how to check it, how to take it back</summary>
+<br>
 
 The certificate holds your login, the SSH key GitHub already shows at `github.com/LOGIN.keys` and two dates. It becomes a commit in this repository. If none of your keys fits, the desk makes one and discards the private half.
 
