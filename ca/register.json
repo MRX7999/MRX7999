@@ -1,9 +1,22 @@
 {
-  "next": 1,
+  "next": 2,
   "crl": {
     "number": 1,
     "at": "2026-12-28T10:55:05.000Z"
   },
-  "entries": [],
+  "entries": [
+    {
+      "number": 1,
+      "id": 42169049,
+      "login": "MRX7999",
+      "lang": "en",
+      "star": false,
+      "key": "throwaway",
+      "serial": "683C357C29F63DD1B387C6CB2567ABBC",
+      "from": "2026-12-28T10:56:05.000Z",
+      "to": "2027-02-13T10:56:04.000Z",
+      "issue": 1
+    }
+  ],
   "revoked": []
 }

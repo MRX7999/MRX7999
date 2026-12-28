@@ -89,7 +89,8 @@ Setup usually takes 15 to 30 minutes and runs on the server, so the app can be c
 
 <!-- wall -->
 <p>
-<a href="https://github.com/MRX7999/MRX7999/issues/new?title=sign+me&body=Hidden+word+%28optional%29%3A+"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/next-0001-uv.svg"><img src="assets/en/next-0001-day.svg" width="132" alt="№ 0001: sign me"></picture></a>
+<a href="https://github.com/MRX7999/MRX7999/issues/new?title=sign+me&body=Hidden+word+%28optional%29%3A+"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/next-0002-uv.svg"><img src="assets/en/next-0002-day.svg" width="132" alt="№ 0002: sign me"></picture></a>
+<a href="issued/MRX7999"><picture><source media="(prefers-color-scheme: dark)" srcset="issued/MRX7999/stamp-683c357c-uv.svg"><img src="issued/MRX7999/stamp-683c357c-day.svg" width="132" alt="№ 0001 MRX7999"></picture></a>
 </p>
 <!-- /wall -->
 

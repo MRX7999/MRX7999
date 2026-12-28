@@ -89,7 +89,8 @@ code --install-extension MRX7999.perplexicode-kilo
 
 <!-- wall -->
 <p>
-<a href="https://github.com/MRX7999/MRX7999/issues/new?title=%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%88%D0%B8%D1%82%D0%B5+%D0%BC%D0%B5%D0%BD%D1%8F&body=%D0%A1%D0%BF%D1%80%D1%8F%D1%82%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5+%D1%81%D0%BB%D0%BE%D0%B2%D0%BE+%28%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%29%3A+"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/next-0001-uv.svg"><img src="assets/ru/next-0001-day.svg" width="132" alt="№ 0001: подпишите меня"></picture></a>
+<a href="https://github.com/MRX7999/MRX7999/issues/new?title=%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%88%D0%B8%D1%82%D0%B5+%D0%BC%D0%B5%D0%BD%D1%8F&body=%D0%A1%D0%BF%D1%80%D1%8F%D1%82%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5+%D1%81%D0%BB%D0%BE%D0%B2%D0%BE+%28%D0%BD%D0%B5%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%29%3A+"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/next-0002-uv.svg"><img src="assets/ru/next-0002-day.svg" width="132" alt="№ 0002: подпишите меня"></picture></a>
+<a href="issued/MRX7999"><picture><source media="(prefers-color-scheme: dark)" srcset="issued/MRX7999/stamp-683c357c-uv.svg"><img src="issued/MRX7999/stamp-683c357c-day.svg" width="132" alt="№ 0001 MRX7999"></picture></a>
 </p>
 <!-- /wall -->
 
